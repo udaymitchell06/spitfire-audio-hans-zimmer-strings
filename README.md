@@ -66,3 +66,4 @@ The library ships with multiple mic perspectives and supports standard sample ra
 Spitfire Audio and Hans Zimmer Strings are trademarks of their respective owners. This page is an unofficial quick-start guide for Windows users and is not affiliated with or endorsed by Spitfire Audio.
 
 <!-- m:96c8fa3133 -->
+
